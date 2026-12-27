@@ -1,0 +1,22 @@
+{
+  "id": "./",
+  "name": "بوابة الشهادات الرسمية",
+  "short_name": "الشهادات",
+  "description": "استخراج الشهادات والتحقق منها",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#11473c",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
