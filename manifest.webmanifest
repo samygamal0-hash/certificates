@@ -2,15 +2,15 @@
   "id": "./",
   "name": "بوابة الشهادات الرسمية",
   "short_name": "الشهادات",
-  "description": "استخراج الشهادات والتحقق منها",
+  "description": "بوابة SAMY الرسمية لاستخراج الشهادات والتحقق من صحتها",
   "lang": "ar",
   "dir": "rtl",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#ffffff",
-  "theme_color": "#11473c",
+  "background_color": "#F4FAFD",
+  "theme_color": "#063B60",
   "icons": [
     {
       "src": "./icon.svg",
