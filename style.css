@@ -34,3 +34,14 @@
 .footer-logo{width:150px;height:112px;object-fit:contain;background:#fff;border-radius:12px}
 .portal-footer small{color:#087F91;font-weight:700}
 @media(max-width:640px){.portal-header-logo-wrap{width:116px;height:116px}.footer-logo{width:130px;height:96px}}
+
+/* Official master logo in certificate preview; preserve certificate data and layout */
+.cert-logo,.cert-watermark{content:url("https://raw.githubusercontent.com/samygamal0-hash/samy-professional-website/main/logo.jpeg");object-fit:contain}
+.cert-logo{width:150px;height:92px}
+.cert-watermark{width:230px;height:210px;opacity:.055}
+@media(max-width:640px){.cert-logo{width:138px;height:88px}}
+.portal-header-logo-wrap{width:116px;height:116px;border-radius:18px;background:#fff;padding:4px;overflow:hidden}
+.portal-header-logo{width:100%;height:100%;object-fit:contain}
+.footer-logo{width:145px;height:110px;object-fit:contain}
+.portal-footer{display:flex;flex-direction:column;align-items:center;gap:5px}
+.portal-footer small{color:#087F91;font-weight:700}
